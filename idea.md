@@ -1,0 +1,6 @@
+Problem: Travel nurses struggle to organize licenses, certifications, housing, contracts, tax-home paperwork, and packing across multiple assignments — they lose track of expiration dates, miss contract red flags, and scramble at move-in.
+Who: Travel nurses (RNs, LPNs, CNAs) on 13-week assignments across states, often juggling 2–4 concurrent licenses and short-notice moves.
+Today: They use scattered emails, phone photos of documents, paper folders, and generic checklists that don't cover nurse-specific needs (compact license states, stipend vs. taxable pay, credential verification portals).
+Alternatives: (1) NurseGrid/BluePipes — mobile apps requiring accounts, cloud sync, and subscriptions; no printable offline kit. (2) TravelTax.com worksheet — PDF-only, no license tracker, no housing or packing lists, not fillable offline.
+Why this wins: Single printable/fillable kit (Markdown + HTML) with zero accounts, zero cloud, nurse-specific fields (compact license map, stipend breakdown, credentialing portal links), works offline on any device, free forever.
+VERDICT: BUILD

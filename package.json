@@ -1,0 +1,11 @@
+{
+  "name": "free-travel-nurse-kit",
+  "version": "1.0.0",
+  "description": "Free printable kit for travel nurses: license tracker, housing checklist, contract review, tax-home worksheet, packing list. By Asdale Dynamics, LLC.",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["travel-nurse", "printable", "checklist", "worksheet", "offline"],
+  "author": "Asdale Dynamics, LLC",
+  "license": "MIT"
+}

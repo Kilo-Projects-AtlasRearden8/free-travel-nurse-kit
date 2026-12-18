@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Travel Nurse Kit — Asdale Dynamics, LLC</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.5; max-width: 800px; margin: 0 auto; padding: 1rem; color: #1a1a1a; background: #fff; }
+    header { border-bottom: 2px solid #2563eb; padding-bottom: 1rem; margin-bottom: 2rem; }
+    h1 { font-size: 1.75rem; margin: 0 0 0.5rem; color: #1e3a5f; }
+    .subtitle { color: #4b5563; margin: 0; }
+    .credit { font-size: 0.875rem; color: #6b7280; margin-top: 0.5rem; }
+    section { margin-bottom: 2.5rem; page-break-inside: avoid; }
+    h2 { font-size: 1.25rem; color: #1e3a5f; border-bottom: 1px solid #d1d5db; padding-bottom: 0.25rem; margin-bottom: 1rem; }
+    h3 { font-size: 1rem; color: #374151; margin-top: 1.5rem; margin-bottom: 0.5rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+    .field { display: flex; flex-direction: column; gap: 0.25rem; }
+    label { font-size: 0.875rem; font-weight: 500; color: #374151; }
+    input, select, textarea { padding: 0.5rem; border: 1px solid #d1d5db; border-radius: 4px; font-family: inherit; font-size: 0.9375rem; background: #fff; }
+    input:focus, select:focus, textarea:focus { outline: 2px solid #2563eb; border-color: #2563eb; }
+    input[type="checkbox"] { width: 1rem; height: 1rem; accent-color: #2563eb; }
+    .checkbox-group { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+    .checkbox-group label { font-weight: 400; cursor: pointer; }
+    table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; }
+    th, td { padding: 0.5rem; border: 1px solid #d1d5db; text-align: left; font-size: 0.875rem; }
+    th { background: #f3f4f6; font-weight: 600; }
+    tr:nth-child(even) { background: #f9fafb; }
+    .checklist { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 0.5rem; }
+    .checklist li { display: flex; align-items: center; gap: 0.5rem; }
+    .btn-row { display: flex; gap: 0.5rem; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #d1d5db; }
+    button { padding: 0.75rem 1.5rem; border: none; border-radius: 4px; font-size: 0.9375rem; font-weight: 500; cursor: pointer; }
+    .btn-primary { background: #2563eb; color: #fff; }
+    .btn-primary:hover { background: #1d4ed8; }
+    .btn-secondary { background: #e5e7eb; color: #1f2937; }
+    .btn-secondary:hover { background: #d1d5db; }
+    @media print {
+      .btn-row { display: none; }
+      body { padding: 0; }
+      section { page-break-inside: avoid; }
+      input, select, textarea { border: none; box-shadow: none; }
+    }
+    .hint { font-size: 0.8125rem; color: #6b7280; margin-top: 0.25rem; }
+    .compact-states { font-size: 0.8125rem; color: #4b5563; background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 4px; padding: 0.75rem; margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Free Travel Nurse Kit</h1>
+    <p class="subtitle">License &amp; Certification Tracker · Housing Checklist · Contract Review Worksheet · Tax-Home Worksheet · Packing List</p>
+    <p class="credit">Created by <strong>Asdale Dynamics, LLC</strong> — Free, offline, no account needed. Print or fill digitally.</p>
+  </header>
+
+  <main>
+    <!-- SECTION 1: LICENSE & CERTIFICATION TRACKER -->
+    <section id="licenses">
+      <h2>1. License &amp; Certification Tracker</h2>
+      <p class="hint">Track every state license, compact privilege, and certification. Compact states (NLC) allow one multistate license — see list below.</p>
+
+      <h3>State Licenses</h3>
+      <table id="licenseTable">
+        <thead>
+          <tr><th>State</th><th>License #</th><th>Type (RN/LPN/CNA)</th><th>Status</th><th>Issue Date</th><th>Expiration</th><th>Compact?</th><th>Verification Portal</th><th>Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><input type="text" placeholder="e.g., CA"></td><td><input type="text"></td><td><select><option value="">—</option><option>RN</option><option>LPN</option><option>CNA</option></select></td><td><select><option value="">—</option><option>Active</option><option>Pending</option><option>Expired</option></select></td><td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td><td><input type="text" placeholder="URL or portal name"></td><td><input type="text"></td></tr>
+          <tr><td><input type="text"></td><td><input type="text"></td><td><select><option value="">—</option><option>RN</option><option>LPN</option><option>CNA</option></select></td><td><select><option value="">—</option><option>Active</option><option>Pending</option><option>Expired</option></select></td><td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td><td><input type="text"></td><td><input type="text"></td></tr>
+          <tr><td><input type="text"></td><td><input type="text"></td><td><select><option value="">—</option><option>RN</option><option>LPN</option><option>CNA</option></select></td><td><select><option value="">—</option><option>Active</option><option>Pending</option><option>Expired</option></select></td><td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td><td><input type="text"></td><td><input type="text"></td></tr>
+          <tr><td><input type="text"></td><td><input type="text"></td><td><select><option value="">—</option><option>RN</option><option>LPN</option><option>CNA</option></select></td><td><select><option value="">—</option><option>Active</option><option>Pending</option><option>Expired</option></select></td><td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td><td><input type="text"></td><td><input type="text"></td></tr>
+        </tbody>
+      </table>
+      <button type="button" onclick="addLicenseRow()">+ Add License Row</button>
+
+      <h3>Certifications</h3>
+      <table id="certTable">
+        <thead>
+          <tr><th>Certification</th><th>Provider</th><th>Cert #</th><th>Issue Date</th><th>Expiration</th><th>Renewal CEUs</th><th>Portal / Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><input type="text" placeholder="e.g., BLS, ACLS, CCRN"></td><td><input type="text" placeholder="AHA, AACN, etc."></td><td><input type="text"></td><td><input type="date"></td><td><input type="date"></td><td><input type="number" placeholder="CEUs" min="0"></td><td><input type="text"></td></tr>
+          <tr><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td><td><input type="date"></td><td><input type="number" min="0"></td><td><input type="text"></td></tr>
+          <tr><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td><td><input type="date"></td><td><input type="number" min="0"></td><td><input type="text"></td></tr>
+        </tbody>
+      </table>
+      <button type="button" onclick="addCertRow()">+ Add Certification Row</button>
+
+      <div class="compact-states">
+        <strong>NLC Compact States (as of 2026):</strong> AL, AZ, AR, CO, DE, FL, GA, ID, IN, IA, KS, KY, LA, ME, MD, MS, MO, MT, NE, NH, NJ, NM, NC, ND, OH, OK, RI, SC, SD, TN, TX, UT, VT, VA, WA, WV, WI, WY (39 states + Guam).<br>
+        <em>Non-compact / pending:</em> CA, CT, HI, IL, MA, MI, MN, NV, NY, OR, PA, WA (pending). Always verify at <a href="https://www.ncsbn.org/compact-licensure" target="_blank" rel="noopener">ncsbn.org</a>.
+      </div>
+    </section>
+
+    <!-- SECTION 2: HOUSING CHECKLIST -->
+    <section id="housing">
+      <h2>2. Housing Checklist</h2>
+      <p class="hint">Use per assignment. Compare 2–3 options side by side. Screenshots of listings + this checklist = faster decisions.</p>
+
+      <div class="grid">
+        <div class="field"><label>Assignment City / State</label><input type="text" placeholder="e.g., Phoenix, AZ"></div>
+        <div class="field"><label>Assignment Dates</label><input type="text" placeholder="Start – End (e.g., 01/15/2026 – 04/15/2026)"></div>
+        <div class="field"><label>Stipend / Month</label><input type="number" placeholder="$" min="0" step="100"></div>
+        <div class="field"><label>Agency Housing Contact</label><input type="text" placeholder="Name, phone, email"></div>
+      </div>
+
+      <h3>Option Comparison</h3>
+      <table>
+        <thead><tr><th>Criteria</th><th>Option A</th><th>Option B</th><th>Option C</th></tr></thead>
+        <tbody>
+          <tr><td>Address / Complex Name</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+          <tr><td>Monthly Rent + Utilities</td><td><input type="number" step="50" placeholder="$"></td><td><input type="number" step="50" placeholder="$"></td><td><input type="number" step="50" placeholder="$"></td></tr>
+          <tr><td>Distance to Facility (mi / min)</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+          <tr><td>Lease Term Matches Contract?</td><td><select><option value="">—</option><option>Yes</option><option>No</option><option>Month-to-month</option></select></td><td><select><option value="">—</option><option>Yes</option><option>No</option><option>Month-to-month</option></select></td><td><select><option value="">—</option><option>Yes</option><option>No</option><option>Month-to-month</option></select></td></tr>
+          <tr><td>Furnished?</td><td><select><option value="">—</option><option>Yes</option><option>No</option><option>Partial</option></select></td><td><select><option value="">—</option><option>Yes</option><option>No</option><option>Partial</option></select></td><td><select><option value="">—</option><option>Yes</option><option>No</option><option>Partial</option></select></td></tr>
+          <tr><td>Parking Included?</td><td><select><option value="">—</option><option>Yes</option><option>No ($/mo)</option></select></td><td><select><option value="">—</option><option>Yes</option><option>No ($/mo)</option></select></td><td><select><option value="">—</option><option>Yes</option><option>No ($/mo)</option></select></td></tr>
+          <tr><td>Washer/Dryer</td><td><select><option value="">—</option><option>In-unit</option><option>On-site</option><option>None</option></select></td><td><select><option value="">—</option><option>In-unit</option><option>On-site</option><option>None</option></select></td><td><select><option value="">—</option><option>In-unit</option><option>On-site</option><option>None</option></select></td></tr>
+          <tr><td>Pet Policy</td><td><input type="text" placeholder="Allowed? Fee?"></td><td><input type="text"></td><td><input type="text"></td></tr>
+          <tr><td>Safety / Walk Score</td><td><input type="text" placeholder="Check walkscore.com"></td><td><input type="text"></td><td><input type="text"></td></tr>
+          <tr><td>Landlord / Mgmt Responsiveness</td><td><select><option value="">—</option><option>Good</option><option>Average</option><option>Poor</option></select></td><td><select><option value="">—</option><option>Good</option><option>Average</option><option>Poor</option></select></td><td><select><option value="">—</option><option>Good</option><option>Average</option><option>Poor</option></select></td></tr>
+          <tr><td>Total Monthly Cost (rent + utils + parking)</td><td><input type="number" step="50" placeholder="$"></td><td><input type="number" step="50" placeholder="$"></td><td><input type="number" step="50" placeholder="$"></td></tr>
+          <tr><td>Stipend Coverage %</td><td><input type="number" placeholder="%" min="0" max="200"></td><td><input type="number" placeholder="%" min="0" max="200"></td><td><input type="number" placeholder="%" min="0" max="200"></td></tr>
+        </tbody>
+      </table>
+
+      <h3>Move-In / Move-Out Tasks</h3>
+      <ul class="checklist">
+        <li><input type="checkbox" id="h1"><label for="h1">Document condition (photos/video) at move-in</label></li>
+        <li><input type="checkbox" id="h2"><label for="h2">Confirm utilities in your name (electric, gas, water, internet)</label></li>
+        <li><input type="checkbox" id="h3"><label for="h3">Set up mail forwarding (USPS) to new address</label></li>
+        <li><input type="checkbox" id="h4"><label for="h4">Update license/certification address with state boards</label></li>
+        <li><input type="checkbox" id="h5"><label for="h5">Register vehicle if staying &gt;30 days (state-dependent)</label></li>
+        <li><input type="checkbox" id="h6"><label for="h6">Locate nearest ER, urgent care, pharmacy, grocery</label></li>
+        <li><input type="checkbox" id="h7"><label for="h7">Test commute at shift times (day/night)</label></li>
+        <li><input type="checkbox" id="h8"><label for="h8">Schedule move-out cleaning &amp; final walkthrough</label></li>
+        <li><input type="checkbox" id="h9"><label for="h9">Cancel/transfer utilities for move-out date</label></li>
+        <li><input type="checkbox" id="h10"><label for="h10">Submit forwarding address to agency &amp; landlord</label></li>
+      </ul>
+    </section>
+
+    <!-- SECTION 3: CONTRACT REVIEW WORKSHEET -->
+    <section id="contract">
+      <h2>3. Contract Review Worksheet</h2>
+      <p class="hint">Review every contract line by line before signing. Flag anything unclear — ask recruiter in writing.</p>
+
+      <h3>Basic Info</h3>
+      <div class="grid">
+        <div class="field"><label>Agency</label><input type="text"></div>
+        <div class="field"><label>Recruiter</label><input type="text"></div>
+        <div class="field"><label>Facility</label><input type="text"></div>
+        <div class="field"><label>Unit / Specialty</label><input type="text"></div>
+        <div class="field"><label>Contract Start</label><input type="date"></div>
+        <div class="field"><label>Contract End</label><input type="date"></div>
+        <div class="field"><label>Weeks Guaranteed</label><input type="number" min="1" max="52"></div>
+        <div class="field"><label>Shift</label><select><option value="">—</option><option>Days</option><option>Nights</option><option>Rotating</option><option>Variable</option></select></div>
+      </div>
+
+      <h3>Pay Breakdown</h3>
+      <table>
+        <thead><tr><th>Component</th><th>Rate</th><th>Hours/Week</th><th>Weekly $</th><th>Taxable?</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Base Hourly (taxable)</td><td><input type="number" step="0.01" placeholder="$"></td><td><input type="number" min="0" max="60"></td><td><input type="number" step="0.01" readonly></td><td><input type="checkbox" checked disabled></td><td><input type="text"></td></tr>
+          <tr><td>Housing Stipend</td><td><input type="number" step="0.01" placeholder="$/wk"></td><td>—</td><td><input type="number" step="0.01" readonly></td><td><input type="checkbox" disabled></td><td><input type="text" placeholder="Must meet IRS accountable plan"></td></tr>
+          <tr><td>Meals &amp; Incidentals (M&amp;IE)</td><td><input type="number" step="0.01" placeholder="$/wk"></td><td>—</td><td><input type="number" step="0.01" readonly></td><td><input type="checkbox" disabled></td><td><input type="text" placeholder="Per diem rate (GSA)"></td></tr>
+          <tr><td>Travel Reimbursement</td><td><input type="number" step="0.01" placeholder="$"></td><td>—</td><td><input type="number" step="0.01" readonly></td><td><input type="checkbox" disabled></td><td><input type="text" placeholder="One-time or per trip"></td></tr>
+          <tr><td>Overtime Rate</td><td><input type="number" step="0.01" placeholder="$/hr"></td><td><input type="number" min="0"></td><td><input type="number" step="0.01" readonly></td><td><input type="checkbox" checked disabled></td><td><input type="text"></td></tr>
+          <tr><td>Callback / Charge Pay</td><td><input type="number" step="0.01" placeholder="$/hr"></td><td><input type="number" min="0"></td><td><input type="number" step="0.01" readonly></td><td><input type="checkbox" checked disabled></td><td><input type="text"></td></tr>
+          <tr><td><strong>Est. Weekly Gross</strong></td><td colspan="5"><strong><input type="number" step="0.01" readonly placeholder="$" style="background:#f3f4f6;"></strong></td></tr>
+        </tbody>
+      </table>
+
+      <h3>Red-Flag Checklist</h3>
+      <ul class="checklist">
+        <li><input type="checkbox" id="c1"><label for="c1">Guaranteed hours clause (penalty if facility cancels)</label></li>
+        <li><input type="checkbox" id="c2"><label for="c2">Cancellation policy (by agency / by facility / by nurse)</label></li>
+        <li><input type="checkbox" id="c3"><label for="c3">Float / cross-train requirement defined?</label></li>
+        <li><input type="checkbox" id="c4"><label for="c4">Orientation paid? How many hours?</label></li>
+        <li><input type="checkbox" id="c5"><label for="c5">Holiday pay rate defined?</label></li>
+        <li><input type="checkbox" id="c6"><label for="c6">Extension / renewal terms clear?</label></li>
+        <li><input type="checkbox" id="c7"><label for="c7">Non-compete radius &amp; duration (avoid &gt;50 mi / &gt;1 yr)</label></li>
+        <li><input type="checkbox" id="c8"><label for="c8">Agency fee transparency (bill rate vs. pay rate)</label></li>
+        <li><input type="checkbox" id="c9"><label for="c9">Housing stipend meets GSA rate for ZIP code?</label></li>
+        <li><input type="checkbox" id="c10"><label for="c10">M&amp;IE stipend meets GSA rate?</label></li>
+        <li><input type="checkbox" id="c11"><label for="c11">Tax-home qualification language (see Tax-Home tab)</label></li>
+        <li><input type="checkbox" id="c12"><label for="c12">Benefits: health, 401(k), licensure reimbursement, CEU allowance</label></li>
+        <li><input type="checkbox" id="c13"><label for="c13">Sick leave / PTO policy (state-mandated?)</label></li>
+        <li><input type="checkbox" id="c14"><label for="c14">Drug test / background check timeline &amp; who pays</label></li>
+        <li><input type="checkbox" id="c15"><label for="c15">All verbal promises documented in writing?</label></li>
+      </ul>
+
+      <h3>Notes / Questions for Recruiter</h3>
+      <textarea rows="4" placeholder="Write questions here. Email recruiter for written answers before signing."></textarea>
+    </section>
+
+    <!-- SECTION 4: TAX-HOME WORKSHEET -->
+    <section id="taxhome">
+      <h2>4. Tax-Home Worksheet</h2>
+      <p class="hint">To keep stipends tax-free, you must maintain a bona fide tax home (IRS Pub 463). Duplicate this sheet per tax year. Not tax advice — consult a CPA.</p>
+
+      <h3>Tax Home Address</h3>
+      <div class="grid">
+        <div class="field"><label>Street Address</label><input type="text"></div>
+        <div class="field"><label>City, State, ZIP</label><input type="text"></div>
+        <div class="field"><label>County</label><input type="text"></div>
+        <div class="field"><label>Own / Rent</label><select><option value="">—</option><option>Own</option><option>Rent</option><option>Family (no rent)</option></select></div>
+      </div>
+
+      <h3>Duplication Test (Must Meet)</h3>
+      <ul class="checklist">
+        <li><input type="checkbox" id="t1"><label for="t1">You pay fair-market rent/mortgage at tax home</label></li>
+        <li><input type="checkbox" id="t2"><label for="t2">You pay utilities (electric, gas, water, internet) at tax home</label></li>
+        <li><input type="checkbox" id="t3"><label for="t3">You maintain furnishings &amp; personal belongings at tax home</label></li>
+        <li><input type="checkbox" id="t4"><label for="t4">You return to tax home regularly (≥30 days/yr recommended)</label></li>
+        <li><input type="checkbox" id="t5"><label for="t5">Tax home is NOT near assignment (≠ commuting distance)</label></li>
+        <li><input type="checkbox" id="t6"><label for="t6">You do NOT rent out tax home while away (or report income)</label></li>
+      </ul>
+
+      <h3>Documentation to Keep</h3>
+      <ul class="checklist">
+        <li><input type="checkbox" id="td1"><label for="td1">Mortgage statement / lease agreement</label></li>
+        <li><input type="checkbox" id="td2"><label for="td2">Utility bills (12 months)</label></li>
+        <li><input type="checkbox" id="td3"><label for="td3">Property tax bill</label></li>
+        <li><input type="checkbox" id="td4"><label for="td4">Driver's license / voter registration at tax home address</label></li>
+        <li><input type="checkbox" id="td5"><label for="td5">Vehicle registration at tax home address</label></li>
+        <li><input type="checkbox" id="td6"><label for="td6">Bank statements showing tax home expenses</label></li>
+        <li><input type="checkbox" id="td7"><label for="td7">Travel receipts (flights, mileage) returning to tax home</label></li>
+        <li><input type="checkbox" id="td8"><label for="td8">Assignment contracts showing distance from tax home</label></li>
+      </ul>
+
+      <h3>Annual Expense Tracker (Tax Year: <input type="number" value="2026" min="2020" max="2030" style="width:80px;">)</h3>
+      <table>
+        <thead><tr><th>Month</th><th>Mortgage/Rent</th><th>Utilities</th><th>Property Tax</th><th>Insurance</th><th>Maintenance</th><th>Travel Home</th><th>Total</th></tr></thead>
+        <tbody>
+          <tr><td>Jan</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
+          <tr><td>Feb</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
+          <tr><td>Mar</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
+          <tr><td>Apr</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
+          <tr><td>May</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
+          <tr><td>Jun</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
+          <tr><td>Jul</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
+          <tr><td>Aug</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
+          <tr><td>Sep</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
+          <tr><td>Oct</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
+          <tr><td>Nov</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
+          <tr><td>Dec</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
+          <tr><td><strong>Total</strong></td><td><strong><input type="number" step="0.01" readonly></strong></td><td><strong><input type="number" step="0.01" readonly></strong></td><td><strong><input type="number" step="0.01" readonly></strong></td><td><strong><input type="number" step="0.01" readonly></strong></td><td><strong><input type="number" step="0.01" readonly></strong></td><td><strong><input type="number" step="0.01" readonly></strong></td><td><strong><input type="number" step="0.01" readonly></strong></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- SECTION 5: PACKING LIST -->
+    <section id="packing">
+      <h2>5. Packing List</h2>
+      <p class="hint">Check off as you pack. Designed for 13-week carry-on + checked bag strategy. Adjust for climate.</p>
+
+      <h3>Clinical Essentials</h3>
+      <ul class="checklist">
+        <li><input type="checkbox" id="p1"><label for="p1">Stethoscope (Littmann Cardiology IV or similar)</label></li>
+        <li><input type="checkbox" id="p2"><label for="p2">Penlight</label></li>
+        <li><input type="checkbox" id="p3"><label for="p3">Trauma shears</label></li>
+        <li><input type="checkbox" id="p4"><label for="p4">Nursing watch (second hand, waterproof)</label></li>
+        <li><input type="checkbox" id="p5"><label for="p5">Compression socks (3–4 pairs, 15–20 mmHg)</label></li>
+        <li><input type="checkbox" id="p6"><label for="p6">Comfortable shoes (2 pairs: Dansko, Hoka, Brooks)</label></li>
+        <li><input type="checkbox" id="p7"><label for="p7">Scrubs (7–10 sets, facility color policy)</label></li>
+        <li><input type="checkbox" id="p8"><label for="p8">Underscrubs / long-sleeve tees (for cold units)</label></li>
+        <li><input type="checkbox" id="p9"><label for="p9">Badge reel / retractable clip</label></li>
+        <li><input type="checkbox" id="p10"><label for="p10">Reference cards (ACLS, PALS, drips, lab values)</label></li>
+      </ul>
+
+      <h3>Documents &amp; Credentials (Carry-On)</h3>
+      <ul class="checklist">
+        <li><input type="checkbox" id="pd1"><label for="pd1">Government photo ID + 1 photocopy</label></li>
+        <li><input type="checkbox" id="pd2"><label for="pd2">RN/LPN/CNA license (physical + digital)</label></li>
+        <li><input type="checkbox" id="pd3"><label for="pd3">BLS / ACLS / PALS / specialty cards</label></li>
+        <li><input type="checkbox" id="pd4"><label for="pd4">Immunization records (MMR, Varicella, Hep B, TB, Flu, COVID)</label></li>
+        <li><input type="checkbox" id="pd5"><label for="pd5">Fit test card (N95)</label></li>
+        <li><input type="checkbox" id="pd6"><label for="pd6">Background check / drug screen results</label></li>
+        <li><input type="checkbox" id="pd7"><label for="pd7">Contract (signed copy)</label></li>
+        <li><input type="checkbox" id="pd8"><label for="pd8">Housing confirmation / lease</label></li>
+        <li><input type="checkbox" id="pd9"><label for="pd9">Insurance cards (health, dental, vision, auto)</label></li>
+        <li><input type="checkbox" id="pd10"><label for="pd10">Tax-home docs (lease, utility bill) for new facility</label></li>
+      </ul>
+
+      <h3>Tech &amp; Admin</h3>
+      <ul class="checklist">
+        <li><input type="checkbox" id="pt1"><label for="pt1">Laptop / tablet + charger</label></li>
+        <li><input type="checkbox" id="pt2"><label for="pt2">Phone + charger + power bank</label></li>
+        <li><input type="checkbox" id="pt3"><label for="pt3">External SSD (encrypted) for docs backup</label></li>
+        <li><input type="checkbox" id="pt4"><label for="pt4">Headphones (noise-canceling for sleep)</label></li>
+        <li><input type="checkbox" id="pt5"><label for="pt5">White noise app / device</label></li>
+      </ul>
+
+      <h3>Personal / Comfort</h3>
+      <ul class="checklist">
+        <li><input type="checkbox" id="pp1"><label for="pp1">Pillow (your own — travel nurses swear by this)</label></li>
+        <li><input type="checkbox" id="pp2"><label for="pp2">Weighted blanket / throw</label></li>
+        <li><input type="checkbox" id="pp3"><label for="pp3">Blackout sleep mask</label></li>
+        <li><input type="checkbox" id="pp4"><label for="pp4">Earplugs (silicone, 10+ pairs)</label></li>
+        <li><input type="checkbox" id="pp5"><label for="pp5">Toiletry kit (TSA liquids bag)</label></li>
+        <li><input type="checkbox" id="pp6"><label for="pp6">Medications (30-day + scripts)</label></li>
+        <li><input type="checkbox" id="pp7"><label for="pp7">Vitamins / supplements</label></li>
+        <li><input type="checkbox" id="pp8"><label for="pp8">Workout gear (resistance bands, yoga mat)</label></li>
+        <li><input type="checkbox" id="pp9"><label for="pp9">Kindle / book / hobby for downtime</label></li>
+        <li><input type="checkbox" id="pp10"><label for="pp10">Photos / small comfort item</label></li>
+      </ul>
+
+      <h3>Kitchen (If Housing Has Kitchen)</h3>
+      <ul class="checklist">
+        <li><input type="checkbox" id="pk1"><label for="pk1">Instant Pot / air fryer (compact)</label></li>
+        <li><input type="checkbox" id="pk2"><label for="pk2">Meal prep containers (glass, 10+)</label></li>
+        <li><input type="checkbox" id="pk3"><label for="pk3">Reusable water bottle (40 oz)</label></li>
+        <li><input type="checkbox" id="pk4"><label for="pk4">Coffee maker / French press + beans</label></li>
+        <li><input type="checkbox" id="pk5"><label for="pk5">Spice kit (mini jars)</label></li>
+      </ul>
+    </section>
+  </main>
+
+  <div class="btn-row">
+    <button class="btn-primary" onclick="saveData()">Save Data Locally</button>
+    <button class="btn-secondary" onclick="loadData()">Load Saved Data</button>
+    <button class="btn-secondary" onclick="clearData()">Clear Form</button>
+    <button class="btn-secondary" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'travel-nurse-kit-data';
+
+    function addLicenseRow() {
+      const tbody = document.querySelector('#licenseTable tbody');
+      const row = document.createElement('tr');
+      row.innerHTML = `
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><select><option value="">—</option><option>RN</option><option>LPN</option><option>CNA</option></select></td>
+        <td><select><option value="">—</option><option>Active</option><option>Pending</option><option>Expired</option></select></td>
+        <td><input type="date"></td>
+        <td><input type="date"></td>
+        <td><input type="checkbox"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+      `;
+      tbody.appendChild(row);
+    }
+
+    function addCertRow() {
+      const tbody = document.querySelector('#certTable tbody');
+      const row = document.createElement('tr');
+      row.innerHTML = `
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="date"></td>
+        <td><input type="date"></td>
+        <td><input type="number" min="0"></td>
+        <td><input type="text"></td>
+      `;
+      tbody.appendChild(row);
+    }
+
+    function collectData() {
+      const data = {};
+      document.querySelectorAll('input, select, textarea').forEach(el => {
+        if (el.type === 'checkbox') {
+          data[el.id] = el.checked;
+        } else if (el.id) {
+          data[el.id] = el.value;
+        }
+      });
+      return data;
+    }
+
+    function saveData() {
+      const data = collectData();
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      alert('Saved to browser localStorage. Works offline!');
+    }
+
+    function loadData() {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (!saved) { alert('No saved data found.'); return; }
+      const data = JSON.parse(saved);
+      Object.entries(data).forEach(([id, value]) => {
+        const el = document.getElementById(id);
+        if (el) {
+          if (el.type === 'checkbox') el.checked = value;
+          else el.value = value;
+        }
+      });
+      alert('Data loaded!');
+    }
+
+    function clearData() {
+      if (confirm('Clear all form data? This cannot be undone.')) {
+        localStorage.removeItem(STORAGE_KEY);
+        document.querySelectorAll('input, select, textarea').forEach(el => {
+          if (el.type === 'checkbox') el.checked = false;
+          else if (!el.readOnly) el.value = '';
+        });
+      }
+    }
+
+    // Auto-calculate tax-home totals
+    document.querySelectorAll('#taxhome table tbody tr').forEach(row => {
+      const inputs = row.querySelectorAll('input[type="number"]');
+      inputs.forEach(input => input.addEventListener('input', () => {
+        const monthInputs = Array.from(row.querySelectorAll('input[type="number"]:not([readonly])'));
+        const total = monthInputs.reduce((sum, el) => sum + (parseFloat(el.value) || 0), 0);
+        const totalEl = row.querySelector('input[readonly]');
+        if (totalEl) totalEl.value = total.toFixed(2);
+      }));
+    });
+
+    // Auto-calculate contract pay totals
+    document.querySelectorAll('#contract table tbody tr').forEach(row => {
+      const inputs = row.querySelectorAll('input[type="number"]');
+      inputs.forEach(input => input.addEventListener('input', () => {
+        const rate = parseFloat(row.querySelector('td:nth-child(2) input')?.value) || 0;
+        const hours = parseFloat(row.querySelector('td:nth-child(3) input')?.value) || 0;
+        const weekly = row.querySelector('td:nth-child(4) input');
+        if (weekly && !weekly.readOnly) weekly.value = (rate * hours).toFixed(2);
+      }));
+    });
+
+    // Grand total for contract
+    function updateContractGrandTotal() {
+      const weeklyInputs = document.querySelectorAll('#contract table tbody tr td:nth-child(4) input[readonly]');
+      let grand = 0;
+      weeklyInputs.forEach(input => { grand += parseFloat(input.value) || 0; });
+      const grandEl = document.querySelector('#contract table tfoot input') || document.querySelector('#contract table tbody tr:last-child input[readonly]');
+      if (grandEl) grandEl.value = grand.toFixed(2);
+    }
+    document.querySelector('#contract table').addEventListener('input', updateContractGrandTotal);
+  </script>
+</body>
+</html>
