@@ -63,10 +63,10 @@
           <tr><th>State</th><th>License #</th><th>Type (RN/LPN/CNA)</th><th>Status</th><th>Issue Date</th><th>Expiration</th><th>Compact?</th><th>Verification Portal</th><th>Notes</th></tr>
         </thead>
         <tbody>
-          <tr><td><input type="text" placeholder="e.g., CA"></td><td><input type="text"></td><td><select><option value="">—</option><option>RN</option><option>LPN</option><option>CNA</option></select></td><td><select><option value="">—</option><option>Active</option><option>Pending</option><option>Expired</option></select></td><td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td><td><input type="text" placeholder="URL or portal name"></td><td><input type="text"></td></tr>
-          <tr><td><input type="text"></td><td><input type="text"></td><td><select><option value="">—</option><option>RN</option><option>LPN</option><option>CNA</option></select></td><td><select><option value="">—</option><option>Active</option><option>Pending</option><option>Expired</option></select></td><td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td><td><input type="text"></td><td><input type="text"></td></tr>
-          <tr><td><input type="text"></td><td><input type="text"></td><td><select><option value="">—</option><option>RN</option><option>LPN</option><option>CNA</option></select></td><td><select><option value="">—</option><option>Active</option><option>Pending</option><option>Expired</option></select></td><td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td><td><input type="text"></td><td><input type="text"></td></tr>
-          <tr><td><input type="text"></td><td><input type="text"></td><td><select><option value="">—</option><option>RN</option><option>LPN</option><option>CNA</option></select></td><td><select><option value="">—</option><option>Active</option><option>Pending</option><option>Expired</option></select></td><td><input type="date"></td><td><input type="date"></td><td><input type="checkbox"></td><td><input type="text"></td><td><input type="text"></td></tr>
+          <tr><td><input type="text" id="license-1-state" placeholder="e.g., CA"></td><td><input type="text" id="license-1-number"></td><td><select id="license-1-type"><option value="">—</option><option>RN</option><option>LPN</option><option>CNA</option></select></td><td><select id="license-1-status"><option value="">—</option><option>Active</option><option>Pending</option><option>Expired</option></select></td><td><input type="date" id="license-1-issue"></td><td><input type="date" id="license-1-exp"></td><td><input type="checkbox" id="license-1-compact"></td><td><input type="text" id="license-1-portal" placeholder="URL or portal name"></td><td><input type="text" id="license-1-notes"></td></tr>
+          <tr><td><input type="text" id="license-2-state"></td><td><input type="text" id="license-2-number"></td><td><select id="license-2-type"><option value="">—</option><option>RN</option><option>LPN</option><option>CNA</option></select></td><td><select id="license-2-status"><option value="">—</option><option>Active</option><option>Pending</option><option>Expired</option></select></td><td><input type="date" id="license-2-issue"></td><td><input type="date" id="license-2-exp"></td><td><input type="checkbox" id="license-2-compact"></td><td><input type="text" id="license-2-portal"></td><td><input type="text" id="license-2-notes"></td></tr>
+          <tr><td><input type="text" id="license-3-state"></td><td><input type="text" id="license-3-number"></td><td><select id="license-3-type"><option value="">—</option><option>RN</option><option>LPN</option><option>CNA</option></select></td><td><select id="license-3-status"><option value="">—</option><option>Active</option><option>Pending</option><option>Expired</option></select></td><td><input type="date" id="license-3-issue"></td><td><input type="date" id="license-3-exp"></td><td><input type="checkbox" id="license-3-compact"></td><td><input type="text" id="license-3-portal"></td><td><input type="text" id="license-3-notes"></td></tr>
+          <tr><td><input type="text" id="license-4-state"></td><td><input type="text" id="license-4-number"></td><td><select id="license-4-type"><option value="">—</option><option>RN</option><option>LPN</option><option>CNA</option></select></td><td><select id="license-4-status"><option value="">—</option><option>Active</option><option>Pending</option><option>Expired</option></select></td><td><input type="date" id="license-4-issue"></td><td><input type="date" id="license-4-exp"></td><td><input type="checkbox" id="license-4-compact"></td><td><input type="text" id="license-4-portal"></td><td><input type="text" id="license-4-notes"></td></tr>
         </tbody>
       </table>
       <button type="button" onclick="addLicenseRow()">+ Add License Row</button>
@@ -77,9 +77,9 @@
           <tr><th>Certification</th><th>Provider</th><th>Cert #</th><th>Issue Date</th><th>Expiration</th><th>Renewal CEUs</th><th>Portal / Notes</th></tr>
         </thead>
         <tbody>
-          <tr><td><input type="text" placeholder="e.g., BLS, ACLS, CCRN"></td><td><input type="text" placeholder="AHA, AACN, etc."></td><td><input type="text"></td><td><input type="date"></td><td><input type="date"></td><td><input type="number" placeholder="CEUs" min="0"></td><td><input type="text"></td></tr>
-          <tr><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td><td><input type="date"></td><td><input type="number" min="0"></td><td><input type="text"></td></tr>
-          <tr><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="date"></td><td><input type="date"></td><td><input type="number" min="0"></td><td><input type="text"></td></tr>
+          <tr><td><input type="text" id="cert-1-name" placeholder="e.g., BLS, ACLS, CCRN"></td><td><input type="text" id="cert-1-provider" placeholder="AHA, AACN, etc."></td><td><input type="text" id="cert-1-number"></td><td><input type="date" id="cert-1-issue"></td><td><input type="date" id="cert-1-exp"></td><td><input type="number" id="cert-1-ceus" placeholder="CEUs" min="0"></td><td><input type="text" id="cert-1-notes"></td></tr>
+          <tr><td><input type="text" id="cert-2-name"></td><td><input type="text" id="cert-2-provider"></td><td><input type="text" id="cert-2-number"></td><td><input type="date" id="cert-2-issue"></td><td><input type="date" id="cert-2-exp"></td><td><input type="number" min="0" id="cert-2-ceus"></td><td><input type="text" id="cert-2-notes"></td></tr>
+          <tr><td><input type="text" id="cert-3-name"></td><td><input type="text" id="cert-3-provider"></td><td><input type="text" id="cert-3-number"></td><td><input type="date" id="cert-3-issue"></td><td><input type="date" id="cert-3-exp"></td><td><input type="number" min="0" id="cert-3-ceus"></td><td><input type="text" id="cert-3-notes"></td></tr>
         </tbody>
       </table>
       <button type="button" onclick="addCertRow()">+ Add Certification Row</button>
@@ -96,28 +96,28 @@
       <p class="hint">Use per assignment. Compare 2–3 options side by side. Screenshots of listings + this checklist = faster decisions.</p>
 
       <div class="grid">
-        <div class="field"><label>Assignment City / State</label><input type="text" placeholder="e.g., Phoenix, AZ"></div>
-        <div class="field"><label>Assignment Dates</label><input type="text" placeholder="Start – End (e.g., 01/15/2026 – 04/15/2026)"></div>
-        <div class="field"><label>Stipend / Month</label><input type="number" placeholder="$" min="0" step="100"></div>
-        <div class="field"><label>Agency Housing Contact</label><input type="text" placeholder="Name, phone, email"></div>
+        <div class="field"><label>Assignment City / State</label><input type="text" id="housing-city" placeholder="e.g., Phoenix, AZ"></div>
+        <div class="field"><label>Assignment Dates</label><input type="text" id="housing-dates" placeholder="Start – End (e.g., 01/15/2026 – 04/15/2026)"></div>
+        <div class="field"><label>Stipend / Month</label><input type="number" id="housing-stipend" placeholder="$" min="0" step="100"></div>
+        <div class="field"><label>Agency Housing Contact</label><input type="text" id="housing-contact" placeholder="Name, phone, email"></div>
       </div>
 
       <h3>Option Comparison</h3>
       <table>
         <thead><tr><th>Criteria</th><th>Option A</th><th>Option B</th><th>Option C</th></tr></thead>
         <tbody>
-          <tr><td>Address / Complex Name</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
-          <tr><td>Monthly Rent + Utilities</td><td><input type="number" step="50" placeholder="$"></td><td><input type="number" step="50" placeholder="$"></td><td><input type="number" step="50" placeholder="$"></td></tr>
-          <tr><td>Distance to Facility (mi / min)</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
-          <tr><td>Lease Term Matches Contract?</td><td><select><option value="">—</option><option>Yes</option><option>No</option><option>Month-to-month</option></select></td><td><select><option value="">—</option><option>Yes</option><option>No</option><option>Month-to-month</option></select></td><td><select><option value="">—</option><option>Yes</option><option>No</option><option>Month-to-month</option></select></td></tr>
-          <tr><td>Furnished?</td><td><select><option value="">—</option><option>Yes</option><option>No</option><option>Partial</option></select></td><td><select><option value="">—</option><option>Yes</option><option>No</option><option>Partial</option></select></td><td><select><option value="">—</option><option>Yes</option><option>No</option><option>Partial</option></select></td></tr>
-          <tr><td>Parking Included?</td><td><select><option value="">—</option><option>Yes</option><option>No ($/mo)</option></select></td><td><select><option value="">—</option><option>Yes</option><option>No ($/mo)</option></select></td><td><select><option value="">—</option><option>Yes</option><option>No ($/mo)</option></select></td></tr>
-          <tr><td>Washer/Dryer</td><td><select><option value="">—</option><option>In-unit</option><option>On-site</option><option>None</option></select></td><td><select><option value="">—</option><option>In-unit</option><option>On-site</option><option>None</option></select></td><td><select><option value="">—</option><option>In-unit</option><option>On-site</option><option>None</option></select></td></tr>
-          <tr><td>Pet Policy</td><td><input type="text" placeholder="Allowed? Fee?"></td><td><input type="text"></td><td><input type="text"></td></tr>
-          <tr><td>Safety / Walk Score</td><td><input type="text" placeholder="Check walkscore.com"></td><td><input type="text"></td><td><input type="text"></td></tr>
-          <tr><td>Landlord / Mgmt Responsiveness</td><td><select><option value="">—</option><option>Good</option><option>Average</option><option>Poor</option></select></td><td><select><option value="">—</option><option>Good</option><option>Average</option><option>Poor</option></select></td><td><select><option value="">—</option><option>Good</option><option>Average</option><option>Poor</option></select></td></tr>
-          <tr><td>Total Monthly Cost (rent + utils + parking)</td><td><input type="number" step="50" placeholder="$"></td><td><input type="number" step="50" placeholder="$"></td><td><input type="number" step="50" placeholder="$"></td></tr>
-          <tr><td>Stipend Coverage %</td><td><input type="number" placeholder="%" min="0" max="200"></td><td><input type="number" placeholder="%" min="0" max="200"></td><td><input type="number" placeholder="%" min="0" max="200"></td></tr>
+          <tr><td>Address / Complex Name</td><td><input type="text" id="housing-a-address"></td><td><input type="text" id="housing-b-address"></td><td><input type="text" id="housing-c-address"></td></tr>
+          <tr><td>Monthly Rent + Utilities</td><td><input type="number" id="housing-a-rent" step="50" placeholder="$"></td><td><input type="number" id="housing-b-rent" step="50" placeholder="$"></td><td><input type="number" id="housing-c-rent" step="50" placeholder="$"></td></tr>
+          <tr><td>Distance to Facility (mi / min)</td><td><input type="text" id="housing-a-distance"></td><td><input type="text" id="housing-b-distance"></td><td><input type="text" id="housing-c-distance"></td></tr>
+          <tr><td>Lease Term Matches Contract?</td><td><select id="housing-a-lease"><option value="">—</option><option>Yes</option><option>No</option><option>Month-to-month</option></select></td><td><select id="housing-b-lease"><option value="">—</option><option>Yes</option><option>No</option><option>Month-to-month</option></select></td><td><select id="housing-c-lease"><option value="">—</option><option>Yes</option><option>No</option><option>Month-to-month</option></select></td></tr>
+          <tr><td>Furnished?</td><td><select id="housing-a-furnished"><option value="">—</option><option>Yes</option><option>No</option><option>Partial</option></select></td><td><select id="housing-b-furnished"><option value="">—</option><option>Yes</option><option>No</option><option>Partial</option></select></td><td><select id="housing-c-furnished"><option value="">—</option><option>Yes</option><option>No</option><option>Partial</option></select></td></tr>
+          <tr><td>Parking Included?</td><td><select id="housing-a-parking"><option value="">—</option><option>Yes</option><option>No ($/mo)</option></select></td><td><select id="housing-b-parking"><option value="">—</option><option>Yes</option><option>No ($/mo)</option></select></td><td><select id="housing-c-parking"><option value="">—</option><option>Yes</option><option>No ($/mo)</option></select></td></tr>
+          <tr><td>Washer/Dryer</td><td><select id="housing-a-laundry"><option value="">—</option><option>In-unit</option><option>On-site</option><option>None</option></select></td><td><select id="housing-b-laundry"><option value="">—</option><option>In-unit</option><option>On-site</option><option>None</option></select></td><td><select id="housing-c-laundry"><option value="">—</option><option>In-unit</option><option>On-site</option><option>None</option></select></td></tr>
+          <tr><td>Pet Policy</td><td><input type="text" id="housing-a-pet" placeholder="Allowed? Fee?"></td><td><input type="text" id="housing-b-pet"></td><td><input type="text" id="housing-c-pet"></td></tr>
+          <tr><td>Safety / Walk Score</td><td><input type="text" id="housing-a-safety" placeholder="Check walkscore.com"></td><td><input type="text" id="housing-b-safety"></td><td><input type="text" id="housing-c-safety"></td></tr>
+          <tr><td>Landlord / Mgmt Responsiveness</td><td><select id="housing-a-mgmt"><option value="">—</option><option>Good</option><option>Average</option><option>Poor</option></select></td><td><select id="housing-b-mgmt"><option value="">—</option><option>Good</option><option>Average</option><option>Poor</option></select></td><td><select id="housing-c-mgmt"><option value="">—</option><option>Good</option><option>Average</option><option>Poor</option></select></td></tr>
+          <tr><td>Total Monthly Cost (rent + utils + parking)</td><td><input type="number" id="housing-a-total" step="50" placeholder="$"></td><td><input type="number" id="housing-b-total" step="50" placeholder="$"></td><td><input type="number" id="housing-c-total" step="50" placeholder="$"></td></tr>
+          <tr><td>Stipend Coverage %</td><td><input type="number" id="housing-a-coverage" placeholder="%" min="0" max="200"></td><td><input type="number" id="housing-b-coverage" placeholder="%" min="0" max="200"></td><td><input type="number" id="housing-c-coverage" placeholder="%" min="0" max="200"></td></tr>
         </tbody>
       </table>
 
@@ -143,27 +143,27 @@
 
       <h3>Basic Info</h3>
       <div class="grid">
-        <div class="field"><label>Agency</label><input type="text"></div>
-        <div class="field"><label>Recruiter</label><input type="text"></div>
-        <div class="field"><label>Facility</label><input type="text"></div>
-        <div class="field"><label>Unit / Specialty</label><input type="text"></div>
-        <div class="field"><label>Contract Start</label><input type="date"></div>
-        <div class="field"><label>Contract End</label><input type="date"></div>
-        <div class="field"><label>Weeks Guaranteed</label><input type="number" min="1" max="52"></div>
-        <div class="field"><label>Shift</label><select><option value="">—</option><option>Days</option><option>Nights</option><option>Rotating</option><option>Variable</option></select></div>
+        <div class="field"><label>Agency</label><input type="text" id="contract-agency"></div>
+        <div class="field"><label>Recruiter</label><input type="text" id="contract-recruiter"></div>
+        <div class="field"><label>Facility</label><input type="text" id="contract-facility"></div>
+        <div class="field"><label>Unit / Specialty</label><input type="text" id="contract-unit"></div>
+        <div class="field"><label>Contract Start</label><input type="date" id="contract-start"></div>
+        <div class="field"><label>Contract End</label><input type="date" id="contract-end"></div>
+        <div class="field"><label>Weeks Guaranteed</label><input type="number" id="contract-weeks" min="1" max="52"></div>
+        <div class="field"><label>Shift</label><select id="contract-shift"><option value="">—</option><option>Days</option><option>Nights</option><option>Rotating</option><option>Variable</option></select></div>
       </div>
 
       <h3>Pay Breakdown</h3>
       <table>
         <thead><tr><th>Component</th><th>Rate</th><th>Hours/Week</th><th>Weekly $</th><th>Taxable?</th><th>Notes</th></tr></thead>
         <tbody>
-          <tr><td>Base Hourly (taxable)</td><td><input type="number" step="0.01" placeholder="$"></td><td><input type="number" min="0" max="60"></td><td><input type="number" step="0.01" readonly></td><td><input type="checkbox" checked disabled></td><td><input type="text"></td></tr>
-          <tr><td>Housing Stipend</td><td><input type="number" step="0.01" placeholder="$/wk"></td><td>—</td><td><input type="number" step="0.01" readonly></td><td><input type="checkbox" disabled></td><td><input type="text" placeholder="Must meet IRS accountable plan"></td></tr>
-          <tr><td>Meals &amp; Incidentals (M&amp;IE)</td><td><input type="number" step="0.01" placeholder="$/wk"></td><td>—</td><td><input type="number" step="0.01" readonly></td><td><input type="checkbox" disabled></td><td><input type="text" placeholder="Per diem rate (GSA)"></td></tr>
-          <tr><td>Travel Reimbursement</td><td><input type="number" step="0.01" placeholder="$"></td><td>—</td><td><input type="number" step="0.01" readonly></td><td><input type="checkbox" disabled></td><td><input type="text" placeholder="One-time or per trip"></td></tr>
-          <tr><td>Overtime Rate</td><td><input type="number" step="0.01" placeholder="$/hr"></td><td><input type="number" min="0"></td><td><input type="number" step="0.01" readonly></td><td><input type="checkbox" checked disabled></td><td><input type="text"></td></tr>
-          <tr><td>Callback / Charge Pay</td><td><input type="number" step="0.01" placeholder="$/hr"></td><td><input type="number" min="0"></td><td><input type="number" step="0.01" readonly></td><td><input type="checkbox" checked disabled></td><td><input type="text"></td></tr>
-          <tr><td><strong>Est. Weekly Gross</strong></td><td colspan="5"><strong><input type="number" step="0.01" readonly placeholder="$" style="background:#f3f4f6;"></strong></td></tr>
+          <tr><td>Base Hourly (taxable)</td><td><input type="number" id="pay-base-rate" step="0.01" placeholder="$"></td><td><input type="number" id="pay-base-hours" min="0" max="60"></td><td><input type="number" id="pay-base-weekly" step="0.01" readonly></td><td><input type="checkbox" checked disabled></td><td><input type="text" id="pay-base-notes"></td></tr>
+          <tr><td>Housing Stipend</td><td><input type="number" id="pay-housing-rate" step="0.01" placeholder="$/wk"></td><td>—</td><td><input type="number" id="pay-housing-weekly" step="0.01" readonly></td><td><input type="checkbox" disabled></td><td><input type="text" id="pay-housing-notes" placeholder="Must meet IRS accountable plan"></td></tr>
+          <tr><td>Meals &amp; Incidentals (M&amp;IE)</td><td><input type="number" id="pay-mie-rate" step="0.01" placeholder="$/wk"></td><td>—</td><td><input type="number" id="pay-mie-weekly" step="0.01" readonly></td><td><input type="checkbox" disabled></td><td><input type="text" id="pay-mie-notes" placeholder="Per diem rate (GSA)"></td></tr>
+          <tr><td>Travel Reimbursement</td><td><input type="number" id="pay-travel-rate" step="0.01" placeholder="$"></td><td>—</td><td><input type="number" id="pay-travel-weekly" step="0.01" readonly></td><td><input type="checkbox" disabled></td><td><input type="text" id="pay-travel-notes" placeholder="One-time or per trip"></td></tr>
+          <tr><td>Overtime Rate</td><td><input type="number" id="pay-ot-rate" step="0.01" placeholder="$/hr"></td><td><input type="number" id="pay-ot-hours" min="0"></td><td><input type="number" id="pay-ot-weekly" step="0.01" readonly></td><td><input type="checkbox" checked disabled></td><td><input type="text" id="pay-ot-notes"></td></tr>
+          <tr><td>Callback / Charge Pay</td><td><input type="number" id="pay-callback-rate" step="0.01" placeholder="$/hr"></td><td><input type="number" id="pay-callback-hours" min="0"></td><td><input type="number" id="pay-callback-weekly" step="0.01" readonly></td><td><input type="checkbox" checked disabled></td><td><input type="text" id="pay-callback-notes"></td></tr>
+          <tr><td><strong>Est. Weekly Gross</strong></td><td colspan="5"><strong><input type="number" id="pay-grand-total" step="0.01" readonly placeholder="$" style="background:#f3f4f6;"></strong></td></tr>
         </tbody>
       </table>
 
@@ -187,7 +187,7 @@
       </ul>
 
       <h3>Notes / Questions for Recruiter</h3>
-      <textarea rows="4" placeholder="Write questions here. Email recruiter for written answers before signing."></textarea>
+      <textarea id="contract-notes" rows="4" placeholder="Write questions here. Email recruiter for written answers before signing."></textarea>
     </section>
 
     <!-- SECTION 4: TAX-HOME WORKSHEET -->
@@ -197,10 +197,10 @@
 
       <h3>Tax Home Address</h3>
       <div class="grid">
-        <div class="field"><label>Street Address</label><input type="text"></div>
-        <div class="field"><label>City, State, ZIP</label><input type="text"></div>
-        <div class="field"><label>County</label><input type="text"></div>
-        <div class="field"><label>Own / Rent</label><select><option value="">—</option><option>Own</option><option>Rent</option><option>Family (no rent)</option></select></div>
+        <div class="field"><label>Street Address</label><input type="text" id="taxhome-address"></div>
+        <div class="field"><label>City, State, ZIP</label><input type="text" id="taxhome-city"></div>
+        <div class="field"><label>County</label><input type="text" id="taxhome-county"></div>
+        <div class="field"><label>Own / Rent</label><select id="taxhome-ownership"><option value="">—</option><option>Own</option><option>Rent</option><option>Family (no rent)</option></select></div>
       </div>
 
       <h3>Duplication Test (Must Meet)</h3>
@@ -225,23 +225,23 @@
         <li><input type="checkbox" id="td8"><label for="td8">Assignment contracts showing distance from tax home</label></li>
       </ul>
 
-      <h3>Annual Expense Tracker (Tax Year: <input type="number" value="2026" min="2020" max="2030" style="width:80px;">)</h3>
+      <h3>Annual Expense Tracker (Tax Year: <input type="number" id="taxhome-year" value="2026" min="2020" max="2030" style="width:80px;">)</h3>
       <table>
         <thead><tr><th>Month</th><th>Mortgage/Rent</th><th>Utilities</th><th>Property Tax</th><th>Insurance</th><th>Maintenance</th><th>Travel Home</th><th>Total</th></tr></thead>
         <tbody>
-          <tr><td>Jan</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
-          <tr><td>Feb</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
-          <tr><td>Mar</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
-          <tr><td>Apr</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
-          <tr><td>May</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
-          <tr><td>Jun</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
-          <tr><td>Jul</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
-          <tr><td>Aug</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
-          <tr><td>Sep</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
-          <tr><td>Oct</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
-          <tr><td>Nov</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
-          <tr><td>Dec</td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01"></td><td><input type="number" step="0.01" readonly></td></tr>
-          <tr><td><strong>Total</strong></td><td><strong><input type="number" step="0.01" readonly></strong></td><td><strong><input type="number" step="0.01" readonly></strong></td><td><strong><input type="number" step="0.01" readonly></strong></td><td><strong><input type="number" step="0.01" readonly></strong></td><td><strong><input type="number" step="0.01" readonly></strong></td><td><strong><input type="number" step="0.01" readonly></strong></td><td><strong><input type="number" step="0.01" readonly></strong></td></tr>
+          <tr><td>Jan</td><td><input type="number" id="taxhome-jan-rent" step="0.01"></td><td><input type="number" id="taxhome-jan-util" step="0.01"></td><td><input type="number" id="taxhome-jan-tax" step="0.01"></td><td><input type="number" id="taxhome-jan-ins" step="0.01"></td><td><input type="number" id="taxhome-jan-maint" step="0.01"></td><td><input type="number" id="taxhome-jan-travel" step="0.01"></td><td><input type="number" id="taxhome-jan-total" step="0.01" readonly></td></tr>
+          <tr><td>Feb</td><td><input type="number" id="taxhome-feb-rent" step="0.01"></td><td><input type="number" id="taxhome-feb-util" step="0.01"></td><td><input type="number" id="taxhome-feb-tax" step="0.01"></td><td><input type="number" id="taxhome-feb-ins" step="0.01"></td><td><input type="number" id="taxhome-feb-maint" step="0.01"></td><td><input type="number" id="taxhome-feb-travel" step="0.01"></td><td><input type="number" id="taxhome-feb-total" step="0.01" readonly></td></tr>
+          <tr><td>Mar</td><td><input type="number" id="taxhome-mar-rent" step="0.01"></td><td><input type="number" id="taxhome-mar-util" step="0.01"></td><td><input type="number" id="taxhome-mar-tax" step="0.01"></td><td><input type="number" id="taxhome-mar-ins" step="0.01"></td><td><input type="number" id="taxhome-mar-maint" step="0.01"></td><td><input type="number" id="taxhome-mar-travel" step="0.01"></td><td><input type="number" id="taxhome-mar-total" step="0.01" readonly></td></tr>
+          <tr><td>Apr</td><td><input type="number" id="taxhome-apr-rent" step="0.01"></td><td><input type="number" id="taxhome-apr-util" step="0.01"></td><td><input type="number" id="taxhome-apr-tax" step="0.01"></td><td><input type="number" id="taxhome-apr-ins" step="0.01"></td><td><input type="number" id="taxhome-apr-maint" step="0.01"></td><td><input type="number" id="taxhome-apr-travel" step="0.01"></td><td><input type="number" id="taxhome-apr-total" step="0.01" readonly></td></tr>
+          <tr><td>May</td><td><input type="number" id="taxhome-may-rent" step="0.01"></td><td><input type="number" id="taxhome-may-util" step="0.01"></td><td><input type="number" id="taxhome-may-tax" step="0.01"></td><td><input type="number" id="taxhome-may-ins" step="0.01"></td><td><input type="number" id="taxhome-may-maint" step="0.01"></td><td><input type="number" id="taxhome-may-travel" step="0.01"></td><td><input type="number" id="taxhome-may-total" step="0.01" readonly></td></tr>
+          <tr><td>Jun</td><td><input type="number" id="taxhome-jun-rent" step="0.01"></td><td><input type="number" id="taxhome-jun-util" step="0.01"></td><td><input type="number" id="taxhome-jun-tax" step="0.01"></td><td><input type="number" id="taxhome-jun-ins" step="0.01"></td><td><input type="number" id="taxhome-jun-maint" step="0.01"></td><td><input type="number" id="taxhome-jun-travel" step="0.01"></td><td><input type="number" id="taxhome-jun-total" step="0.01" readonly></td></tr>
+          <tr><td>Jul</td><td><input type="number" id="taxhome-jul-rent" step="0.01"></td><td><input type="number" id="taxhome-jul-util" step="0.01"></td><td><input type="number" id="taxhome-jul-tax" step="0.01"></td><td><input type="number" id="taxhome-jul-ins" step="0.01"></td><td><input type="number" id="taxhome-jul-maint" step="0.01"></td><td><input type="number" id="taxhome-jul-travel" step="0.01"></td><td><input type="number" id="taxhome-jul-total" step="0.01" readonly></td></tr>
+          <tr><td>Aug</td><td><input type="number" id="taxhome-aug-rent" step="0.01"></td><td><input type="number" id="taxhome-aug-util" step="0.01"></td><td><input type="number" id="taxhome-aug-tax" step="0.01"></td><td><input type="number" id="taxhome-aug-ins" step="0.01"></td><td><input type="number" id="taxhome-aug-maint" step="0.01"></td><td><input type="number" id="taxhome-aug-travel" step="0.01"></td><td><input type="number" id="taxhome-aug-total" step="0.01" readonly></td></tr>
+          <tr><td>Sep</td><td><input type="number" id="taxhome-sep-rent" step="0.01"></td><td><input type="number" id="taxhome-sep-util" step="0.01"></td><td><input type="number" id="taxhome-sep-tax" step="0.01"></td><td><input type="number" id="taxhome-sep-ins" step="0.01"></td><td><input type="number" id="taxhome-sep-maint" step="0.01"></td><td><input type="number" id="taxhome-sep-travel" step="0.01"></td><td><input type="number" id="taxhome-sep-total" step="0.01" readonly></td></tr>
+          <tr><td>Oct</td><td><input type="number" id="taxhome-oct-rent" step="0.01"></td><td><input type="number" id="taxhome-oct-util" step="0.01"></td><td><input type="number" id="taxhome-oct-tax" step="0.01"></td><td><input type="number" id="taxhome-oct-ins" step="0.01"></td><td><input type="number" id="taxhome-oct-maint" step="0.01"></td><td><input type="number" id="taxhome-oct-travel" step="0.01"></td><td><input type="number" id="taxhome-oct-total" step="0.01" readonly></td></tr>
+          <tr><td>Nov</td><td><input type="number" id="taxhome-nov-rent" step="0.01"></td><td><input type="number" id="taxhome-nov-util" step="0.01"></td><td><input type="number" id="taxhome-nov-tax" step="0.01"></td><td><input type="number" id="taxhome-nov-ins" step="0.01"></td><td><input type="number" id="taxhome-nov-maint" step="0.01"></td><td><input type="number" id="taxhome-nov-travel" step="0.01"></td><td><input type="number" id="taxhome-nov-total" step="0.01" readonly></td></tr>
+          <tr><td>Dec</td><td><input type="number" id="taxhome-dec-rent" step="0.01"></td><td><input type="number" id="taxhome-dec-util" step="0.01"></td><td><input type="number" id="taxhome-dec-tax" step="0.01"></td><td><input type="number" id="taxhome-dec-ins" step="0.01"></td><td><input type="number" id="taxhome-dec-maint" step="0.01"></td><td><input type="number" id="taxhome-dec-travel" step="0.01"></td><td><input type="number" id="taxhome-dec-total" step="0.01" readonly></td></tr>
+          <tr><td><strong>Total</strong></td><td><strong><input type="number" id="taxhome-total-rent" step="0.01" readonly></strong></td><td><strong><input type="number" id="taxhome-total-util" step="0.01" readonly></strong></td><td><strong><input type="number" id="taxhome-total-tax" step="0.01" readonly></strong></td><td><strong><input type="number" id="taxhome-total-ins" step="0.01" readonly></strong></td><td><strong><input type="number" id="taxhome-total-maint" step="0.01" readonly></strong></td><td><strong><input type="number" id="taxhome-total-travel" step="0.01" readonly></strong></td><td><strong><input type="number" id="taxhome-grand-total" step="0.01" readonly></strong></td></tr>
         </tbody>
       </table>
     </section>
@@ -326,16 +326,17 @@
     function addLicenseRow() {
       const tbody = document.querySelector('#licenseTable tbody');
       const row = document.createElement('tr');
+      const rowId = 'license-' + Date.now();
       row.innerHTML = `
-        <td><input type="text"></td>
-        <td><input type="text"></td>
-        <td><select><option value="">—</option><option>RN</option><option>LPN</option><option>CNA</option></select></td>
-        <td><select><option value="">—</option><option>Active</option><option>Pending</option><option>Expired</option></select></td>
-        <td><input type="date"></td>
-        <td><input type="date"></td>
-        <td><input type="checkbox"></td>
-        <td><input type="text"></td>
-        <td><input type="text"></td>
+        <td><input type="text" id="${rowId}-state"></td>
+        <td><input type="text" id="${rowId}-number"></td>
+        <td><select id="${rowId}-type"><option value="">—</option><option>RN</option><option>LPN</option><option>CNA</option></select></td>
+        <td><select id="${rowId}-status"><option value="">—</option><option>Active</option><option>Pending</option><option>Expired</option></select></td>
+        <td><input type="date" id="${rowId}-issue"></td>
+        <td><input type="date" id="${rowId}-exp"></td>
+        <td><input type="checkbox" id="${rowId}-compact"></td>
+        <td><input type="text" id="${rowId}-portal"></td>
+        <td><input type="text" id="${rowId}-notes"></td>
       `;
       tbody.appendChild(row);
     }
@@ -343,14 +344,15 @@
     function addCertRow() {
       const tbody = document.querySelector('#certTable tbody');
       const row = document.createElement('tr');
+      const rowId = 'cert-' + Date.now();
       row.innerHTML = `
-        <td><input type="text"></td>
-        <td><input type="text"></td>
-        <td><input type="text"></td>
-        <td><input type="date"></td>
-        <td><input type="date"></td>
-        <td><input type="number" min="0"></td>
-        <td><input type="text"></td>
+        <td><input type="text" id="${rowId}-name"></td>
+        <td><input type="text" id="${rowId}-provider"></td>
+        <td><input type="text" id="${rowId}-number"></td>
+        <td><input type="date" id="${rowId}-issue"></td>
+        <td><input type="date" id="${rowId}-exp"></td>
+        <td><input type="number" min="0" id="${rowId}-ceus"></td>
+        <td><input type="text" id="${rowId}-notes"></td>
       `;
       tbody.appendChild(row);
     }
@@ -398,36 +400,80 @@
     }
 
     // Auto-calculate tax-home totals
-    document.querySelectorAll('#taxhome table tbody tr').forEach(row => {
-      const inputs = row.querySelectorAll('input[type="number"]');
-      inputs.forEach(input => input.addEventListener('input', () => {
-        const monthInputs = Array.from(row.querySelectorAll('input[type="number"]:not([readonly])'));
-        const total = monthInputs.reduce((sum, el) => sum + (parseFloat(el.value) || 0), 0);
-        const totalEl = row.querySelector('input[readonly]');
+    const taxHomeMonths = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
+    taxHomeMonths.forEach(month => {
+      const rowInputs = document.querySelectorAll(`#taxhome-${month}-rent, #taxhome-${month}-util, #taxhome-${month}-tax, #taxhome-${month}-ins, #taxhome-${month}-maint, #taxhome-${month}-travel`);
+      rowInputs.forEach(input => input.addEventListener('input', () => {
+        let total = 0;
+        rowInputs.forEach(el => { total += parseFloat(el.value) || 0; });
+        const totalEl = document.getElementById(`taxhome-${month}-total`);
         if (totalEl) totalEl.value = total.toFixed(2);
       }));
     });
 
-    // Auto-calculate contract pay totals
-    document.querySelectorAll('#contract table tbody tr').forEach(row => {
-      const inputs = row.querySelectorAll('input[type="number"]');
-      inputs.forEach(input => input.addEventListener('input', () => {
-        const rate = parseFloat(row.querySelector('td:nth-child(2) input')?.value) || 0;
-        const hours = parseFloat(row.querySelector('td:nth-child(3) input')?.value) || 0;
-        const weekly = row.querySelector('td:nth-child(4) input');
-        if (weekly && !weekly.readOnly) weekly.value = (rate * hours).toFixed(2);
+    // Auto-calculate tax-home column totals
+    const taxHomeColumns = ['rent','util','tax','ins','maint','travel'];
+    taxHomeColumns.forEach(col => {
+      const colInputs = document.querySelectorAll(`[id^="taxhome-"][id$="-${col}"]:not([id*="total"])`);
+      colInputs.forEach(input => input.addEventListener('input', () => {
+        let total = 0;
+        colInputs.forEach(el => { total += parseFloat(el.value) || 0; });
+        const totalEl = document.getElementById(`taxhome-total-${col}`);
+        if (totalEl) totalEl.value = total.toFixed(2);
       }));
+    });
+
+    // Auto-calculate tax-home grand total
+    document.querySelectorAll('#taxhome table input[type="number"]').forEach(input => {
+      input.addEventListener('input', () => {
+        let grand = 0;
+        taxHomeColumns.forEach(col => {
+          const el = document.getElementById(`taxhome-total-${col}`);
+          if (el) grand += parseFloat(el.value) || 0;
+        });
+        const grandEl = document.getElementById('taxhome-grand-total');
+        if (grandEl) grandEl.value = grand.toFixed(2);
+      });
+    });
+
+    // Auto-calculate contract pay totals
+    const payRows = [
+      {rate: 'pay-base-rate', hours: 'pay-base-hours', weekly: 'pay-base-weekly'},
+      {rate: 'pay-housing-rate', hours: null, weekly: 'pay-housing-weekly'},
+      {rate: 'pay-mie-rate', hours: null, weekly: 'pay-mie-weekly'},
+      {rate: 'pay-travel-rate', hours: null, weekly: 'pay-travel-weekly'},
+      {rate: 'pay-ot-rate', hours: 'pay-ot-hours', weekly: 'pay-ot-weekly'},
+      {rate: 'pay-callback-rate', hours: 'pay-callback-hours', weekly: 'pay-callback-weekly'},
+    ];
+    payRows.forEach(row => {
+      const rateEl = document.getElementById(row.rate);
+      const weeklyEl = document.getElementById(row.weekly);
+      if (row.hours) {
+        const hoursEl = document.getElementById(row.hours);
+        [rateEl, hoursEl].forEach(el => el?.addEventListener('input', () => {
+          const rate = parseFloat(rateEl?.value) || 0;
+          const hours = parseFloat(hoursEl?.value) || 0;
+          if (weeklyEl) weeklyEl.value = (rate * hours).toFixed(2);
+          updateContractGrandTotal();
+        }));
+      } else {
+        rateEl?.addEventListener('input', () => {
+          if (weeklyEl) weeklyEl.value = (parseFloat(rateEl.value) || 0).toFixed(2);
+          updateContractGrandTotal();
+        });
+      }
     });
 
     // Grand total for contract
     function updateContractGrandTotal() {
-      const weeklyInputs = document.querySelectorAll('#contract table tbody tr td:nth-child(4) input[readonly]');
       let grand = 0;
-      weeklyInputs.forEach(input => { grand += parseFloat(input.value) || 0; });
-      const grandEl = document.querySelector('#contract table tfoot input') || document.querySelector('#contract table tbody tr:last-child input[readonly]');
+      payRows.forEach(row => {
+        const weeklyEl = document.getElementById(row.weekly);
+        if (weeklyEl) grand += parseFloat(weeklyEl.value) || 0;
+      });
+      const grandEl = document.getElementById('pay-grand-total');
       if (grandEl) grandEl.value = grand.toFixed(2);
     }
-    document.querySelector('#contract table').addEventListener('input', updateContractGrandTotal);
   </script>
 </body>
 </html>
